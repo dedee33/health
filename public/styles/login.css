@@ -1,0 +1,205 @@
+body{
+    background-image: url("odd.jpeg");
+    background-size: cover;
+}
+@media(max-width:500px){
+    #header{
+        width: 100%;
+        overflow: none;
+        background-color: rgb(6, 65, 92);
+        color: gainsboro;
+        height: 30px;
+        font-weight: 600;
+        padding-left: 10px;
+       
+             }
+
+    #content{
+        width: 100%;
+        padding: 10px;
+         }
+
+    #reset{
+        text-decoration: underline;
+        font-weight: 500;
+        color: rgb(39, 207, 230);
+        margin-left: 20%;
+        position: relative;
+        top: 40px;
+        }
+
+    #body{
+        overflow: hidden;
+        position: fixed;
+           }
+
+    #staff{
+        color: gainsboro;
+        margin-left: 34%;
+        text-decoration: underline;
+          }
+
+    #form{
+         margin-top: 60px;
+         background-color: rgb(6, 65, 92);
+         padding: 10px;
+         padding-top: 20px;
+         border-radius: 8px;
+         height: 400px;
+            } 
+
+    #username{
+        width: 97%;
+        height: 45px;
+        border-radius: 8px;
+        margin-top: 20px;
+        outline: none;
+           }
+    #username::placeholder{
+        position: relative;
+        left: 23%;
+        
+          } 
+
+    #pass{
+        width: 97%;
+        height: 45px;
+        border-radius: 8px;
+        margin-top: 40px;
+        outline: none;
+        }
+
+    #pass::placeholder{
+        position: relative;
+        left: 23%;
+        
+          } 
+
+    #login{
+        width: 80%;
+        margin-top: 40px;
+        margin-left: 20px;
+          }
+
+    #heading{
+         color: azure;
+         font-family: sans-serif;
+         font-size: 10px;
+         font-weight: 500;
+         margin-top: 10px;
+         }
+
+    #warn{
+        margin-top: 20px;
+        padding-left: 20%;
+         }
+
+    #success{
+         margin-top: 50px;
+         opacity: 0;
+              }
+    #foot{
+         font-size: 10px;
+         margin-top: 80px;
+         color: gainsboro;
+         margin-left: 23%;
+           }
+}
+
+@media (min-width:500px){
+    #header{
+        width: 100%;
+        overflow: none;
+        background-color: rgb(6, 65, 92);
+        color: gainsboro;
+        height: 40px;
+        font-weight: 700;
+        padding-left: 30px;
+        font-size: 20px;
+        padding-top: 5px;
+             }
+    #form{
+         margin-top: 40px;
+         background-color: rgb(6, 65, 92);
+         padding: 10px;
+         padding-top: 20px;
+         border-radius: 13px;
+         height: 400px;
+         margin-left: 10px;
+         } 
+
+    #content{
+        width: 32%;
+        padding: 10px;
+        margin-left: 30%;
+           }     
+
+    #staff{
+        color: white;
+        margin-left: 30%;
+        text-decoration: underline;
+            }
+
+    #username{
+        width: 80%;
+        height: 45px;
+        border-radius: 8px;
+        margin-top: 20px;
+        outline: none;
+        margin-left: 10%;
+              }
+    #username::placeholder{
+        position: relative;
+        left: 22%;
+    }
+    
+    #pass{
+       width: 80%;
+       height: 45px;
+       border-radius: 8px;
+       margin-top: 40px;
+       outline: none;
+       margin-left: 10%;
+          }
+    #pass::placeholder{
+        position: relative;
+        left: 23%;
+        
+          }      
+          
+    #login{
+         width: 60%;
+         margin-top: 40px;
+         margin-left: 20%;
+           }    
+      
+    #reset{
+        text-decoration: underline;
+        font-weight: 500;
+        color: rgb(39, 207, 230);
+        margin-left: 30%;
+        position: relative;
+        top: 40px;
+             }
+
+    #success{
+         margin-top: 20px;
+         opacity: 0;
+         font-weight: 501;
+              }  
+              
+    #foot{
+         margin-left: 15%;
+         margin-top: 10px;
+         color: gainsboro;
+         }        
+         
+    #warn{
+        margin-top: 20px;
+        padding-left: 20%;
+         }   
+         
+       body{
+        background-color: rgb(6, 65, 92);
+       }
+    }

@@ -1,0 +1,964 @@
+body{
+    background-image: url("/imgs/odd.jpeg");
+    overflow: hidden;
+}
+
+/* ---- SMALL SCREEN STYLES ---- */
+@media (max-width:700px){
+
+    .del{
+        margin-left: 6px;
+        color: coral;
+    }
+
+    .view{
+        padding-left: 10px;
+        border-radius: 8px;
+       }
+
+    #history-gif{
+            width: 98%;
+            height: 200px;
+            margin-left: 3%;
+            margin-top: 20px;
+            border-radius: 20px;
+         }
+    #no-history-header{
+        color: gainsboro;
+        font-weight: bold;
+        font-size: 18px;
+        margin-left: 25%;
+               }
+
+    #no-history{
+              padding: 10px;
+              height: auto;
+              border: none;
+             }
+
+     #admin-edit{
+           margin-left: 35%;
+           margin-top: 50px;
+             }
+
+    .field{
+        display: flex;
+        align-items: center;
+    }
+
+    .labels{
+                color: gainsboro;
+                font-weight: 501;
+                padding-top: 20px;
+                margin-right: 2px;
+             }
+
+    .inp{
+        width: 82%;
+        display: inline-block;
+        margin-top: 25px;
+        height: 40px;
+        border-radius: 8px;
+        background-color: darkcyan;
+        padding-left: 25%;
+        outline: none;
+
+       }
+
+    .admin-value{
+          color: silver;
+          font-weight: 400;
+          margin-left: 10px;
+      }
+
+    .admin{
+         color: gainsboro;
+         font-weight: 504;
+         margin-left: 10%;
+        }
+
+    #duck{
+        height: 150px;
+        width: 150px;
+        border-radius: 50%;
+        margin-left: 27%;
+    }
+
+    .conzy{
+             height: 70px;
+             overflow: hidden;
+             border-top: 1px solid silver;
+             width: 94%;
+             border-radius: 10px;
+             text-align: center;
+             padding: 10px;
+             border-bottom: 1px solid silver;
+             position: relative;
+           }
+    #formheader{
+            color: gainsboro;
+            padding-left: 26%;
+            background-color: rgb(11, 52, 80);;
+            margin-top: 10px;
+            font-weight: 502;
+            letter-spacing: 1px;
+            border-bottom: 2px solid silver;
+            margin-left: 20px;
+            margin-right: 20px;
+            border-radius: 8px;
+           }
+
+    #formbody{
+            background-color: rgb(11, 52, 80);
+           }
+
+    #floppy{
+            margin-left: 6px;
+           }
+
+    #submitbtn{
+            margin-left: 22%;
+            margin-top: 30px;
+           }
+
+    #inp{
+        color: black;
+        padding: 5px 20px;
+        width: 100%;
+        background-color: rgb(245, 236, 236);
+        outline: none;
+        margin-top: 20px;
+        border-radius: 8px;
+         }
+
+    #inp::placeholder{
+            color: black;
+            position: relative;
+            left: 15%;
+         }
+
+    #patientcard{
+        background-color: rgb(11, 52, 80);
+        background-size: cover;
+        }
+
+    .cun{
+        font-size: 11px;
+        display: inline-flex;
+        flex-wrap: nowrap;
+        flex-direction: row;
+        padding-top: 5px;
+         }
+
+    #conzy{
+        margin-left: 2px;
+         height: 65px;
+         margin-top: 1px solid silver;
+         margin-bottom: 1px solid silver;
+         border-radius: 8px;
+           }
+
+
+
+    #dush{
+         color:wheat;
+         font-family: cursive;
+         font-weight: 500;
+         border-bottom: 1px solid silver;
+         padding-left:30% ;
+         width: 98%;
+         
+         }
+
+    #search::placeholder{
+            position: relative;
+            left: 3%;
+            color: rgb(165, 162, 162);
+        }
+
+    #searchicon{
+          color: gainsboro;
+          margin-right: 20px;
+          font-weight: bold;
+        }
+
+    #search{
+          width: 80%;
+          height: 35px;
+          background-color: rgb(14, 45, 66);
+          border: 1px solid rgb(172, 171, 170);
+          border-radius: 7px;
+          outline: none;
+          color: gainsboro;
+          padding-left: 10px;
+         }
+    #cudrow{
+            border: 1px solid silver;
+            border-radius: 8px;
+            position: sticky;
+            max-height: 800px;
+            height: 700px;
+            overflow-y: auto;
+            overflow-x: hidden;
+            padding: 15px 10px;
+            
+    
+         }
+
+    #cudrow2{
+            border: 1px solid silver;
+            border-radius: 8px;
+            position: sticky;
+            max-height: 800px;
+            height: 700px;
+            overflow-y: auto;
+            overflow-x: hidden;
+            padding: 15px 1px;
+            
+    
+         }
+
+    #cud{
+            display: inline-flex;
+            flex-wrap: nowrap;
+            overflow-x: auto;
+            overflow-y: hidden;
+            color: gainsboro;
+            scrollbar-width: none;
+         }
+    #personas{
+            text-align: center;
+            color: gainsboro;
+            font-family: sans-serif;
+            border-top: 1px solid cadetblue;
+            border-bottom: 1px solid cadetblue;
+            font-weight: 510;
+            border-radius: 5px;
+            background-image: url('/imgs/off.jpeg');
+                }
+    #home{
+        padding-top: 3px;
+        overflow: auto;
+        background-color: rgb(6, 65, 92);
+        border-radius: 5px;
+        padding-bottom: 30px;
+        padding: -10px;
+           }
+
+    #patients{
+        padding-top: 3px;
+        overflow: auto;
+        background-color: rgb(6, 65, 92);
+        border-radius: 5px;
+        padding-bottom: 30px;
+
+            }
+
+    #surch{
+        padding-top: 3px;
+        overflow: auto;
+        background-color: rgb(6, 65, 92);
+        border-radius: 5px;
+        padding-bottom: 30px;
+
+            }
+
+
+    #appointments{
+        padding-top: 3px;
+        overflow: auto;
+        background-color: rgb(6, 65, 92);
+        border-radius: 5px;
+        padding-bottom: 30px;
+            }
+
+    #notifications{
+        padding-top: 3px;
+        overflow: auto;
+        background-color: rgb(6, 65, 92);
+        border-radius: 5px;
+        padding-bottom: 30px;
+            }
+
+    #profile{
+        padding-top: 3px;
+        overflow: auto;
+        background-color: rgb(6, 65, 92);
+        border-radius: 5px;
+        padding-bottom: 30px;
+            }
+
+    #history{
+        padding-top: 3px;
+        overflow: auto;
+        background-color: rgb(6, 65, 92);
+        border-radius: 5px;
+        padding-bottom: 30px;
+            }
+ 
+    #header{
+        width: 100%;
+        border-bottom: 1px solid cadetblue;
+        overflow: hidden;
+        background-color: rgb(6, 65, 92);
+        color: gainsboro;
+        height: 40px;
+        font-weight: bold;
+        position: fixed;
+        display: inline-flex;
+        flex-wrap: nowrap;
+        margin-top: 1px;
+        padding-left: 10px;
+        padding-right: 1px;
+        padding: 10px;
+        z-index: 900000;
+       
+             }
+
+    #admin{
+          margin-left: 16%;
+          }   
+          
+          
+    #adm{
+         font-weight: 100;
+         color: goldenrod;
+         font-style: oblique;
+       }
+
+
+    #menu{
+        margin-left: 20%;
+        font-size: 25px;
+        font-weight: bold;
+        position: relative;
+        top: -5px;
+             }
+
+    #menu2{
+         margin-left: 10%;
+         font-size: 25px;
+         font-weight: bold;
+         position: relative;
+         top: -5px;
+         }  
+         
+    #content{
+        padding: 6px;
+        padding-top: 1px;
+        margin-top: 50px;
+        background-image: url('/imgs/odd.jpeg');
+        position: fixed;
+        height: 100%;
+        width: 100%;
+        overflow: auto;
+        padding-bottom: 50px;
+           
+             }
+
+    #canvas{
+        width: 60%;
+        margin-top: 35px;
+        background-image: url("/imgs/off.jpeg");
+        background-size: cover;
+        height: 100%;
+          }  
+      
+    
+    #category{
+        display: inline-flex;
+        flex-wrap: nowrap;
+        color: gainsboro;
+        font-weight: 500;
+        
+           }
+
+    #cancel{
+        color: gainsboro;
+        font-weight: bold;
+          }
+
+    #pills{
+         display: flex;
+         flex-direction: column;
+         flex-wrap: nowrap;
+         padding: 10%;
+         position: relative;
+         top: -50px;
+         overflow-y: auto;
+          }
+
+    #navlink{
+            display: flex;
+            flex-grow: 1;
+            padding-left:20%;
+            border: 1px solid cadetblue;
+            margin-top: 40px;
+            color: gainsboro;
+          }
+
+    #ico{
+        margin-right: 10px;
+          }
+
+    #card{
+       height: 110px;
+       overflow: none;
+       width: 100%;
+       background-color: dodgerblue;
+        }
+
+    #card2{
+       height: 110px;
+       overflow: none;
+       background-color: rgb(46, 214, 206);
+        }
+
+    #card3{
+       height: 110px;
+       overflow: none;
+       background-color: rgb(255, 132, 138);
+        } 
+    
+    #card4{
+       height: 110px;
+       overflow: none;
+       margin-top: 60px;
+       background-color: rgb(177, 96, 231);
+        }    
+
+    #card5{
+       height: 110px;
+       overflow: none;
+       background-color: rgb(247, 180, 94);
+       margin-top: 60px;
+        } 
+
+    #card6{
+       height: 110px;
+       overflow: none;
+       background-color: #43f862;
+       margin-top: 60px;
+        }  
+
+    #cardHeader{
+       padding-left: 23%;
+       font-weight: bolder;
+       letter-spacing: 1px;
+       word-spacing: 10px;
+         }
+
+    #patientsNumber{
+         padding-left: 45%;
+         font-size: 23px;
+         font-weight: bold;
+         padding-top: 20px;
+              }  
+              
+    #gif{
+         height: 110px;
+         width: 100%;
+         border-radius: 10px;
+         margin-top: 50px;
+        }
+
+    #foot{
+            color: gainsboro;
+            margin-top: 7%;
+            margin-left: 10%;
+        }
+
+}
+
+
+
+
+/* ---- LARGE SCREEN STYLES ----*/
+
+@media (min-width:701px){
+
+     .del{
+        margin-left: 14px;
+        color: coral;
+        }
+
+    .view{
+         padding-left: 5px;
+         border-radius: 8px;
+         }
+
+    
+    #history-gif{
+            width: 60%;
+            height: 200px;
+            margin-left: 16%;
+            margin-top: 20px;
+            border-radius: 20px;
+         }
+    #no-history-header{
+        color: gainsboro;
+        font-weight: 500;
+        font-size: 26px;
+        margin-left: 35%;
+               }
+
+    #no-history{
+              padding: 10px;
+              height: auto;
+              border: none;
+             }
+
+    .field{
+        display: flex;
+        align-items: center;
+    }
+
+    .labels{
+                color: gainsboro;
+                font-weight: 501;
+                padding-top: 20px;
+                margin-right: 10px;
+             }
+    #foot{
+        color: gainsboro;
+        margin-left: 35%;
+        margin-top: 5%;
+         }
+
+    #pencil{
+        margin-left: 6px;
+       }
+
+    #admin-form{
+        margin-left: 2px;
+           }
+
+    #admin-edit{
+           margin-left: 35%;
+           margin-top: 50px;
+             }
+
+
+    .inp{
+        width: 85%;
+        display: inline-block;
+        margin-top: 25px;
+        height: 40px;
+        border-radius: 8px;
+        background-color: darkcyan;
+        padding-left: 25%;
+        outline: none;
+
+       }
+
+    .admin-value{
+           margin-left: 20px;
+           color: rgb(187, 180, 180);
+               }
+    .hr{
+        color: gainsboro;
+           }
+
+    .admin{
+            color: gainsboro;
+            margin-left: 10%;
+            font-weight: bold;
+            margin-top: 10px;
+          }
+
+    #duck{
+        margin-top: 20px;
+        margin-left: 30%;
+        width: 200px;
+        height: 200px;
+        border-radius: 50%;
+       }
+
+    #profile-row{
+           padding: 10px 7px;
+         }
+
+    #profile-column{
+        border: 1px solid cadetblue;
+        border-radius: 8px;
+       }
+
+    #details-column{
+        border: 1px solid cadetblue;
+        border-radius: 8px;
+        padding-top: 20px;
+
+       }
+
+    #submitbtn{
+       width: 25%;
+       margin-top: 40px;
+       margin-left: 30%;
+       margin-bottom: 30px;
+       }
+
+    #formrow{
+        margin-left: 30px;
+         }
+
+    #inp{
+           color: black;
+           padding: 5px 5px;
+           background-color: rgb(245, 236, 236);
+           outline: none;
+           margin-top: 30px;
+           border-radius: 8px;
+           width: 45%;
+           margin-left: 10px;
+         }
+    #inp::placeholder{
+            position: relative;
+            left: 10%;
+         }
+
+    #formheader{
+            color: gainsboro;
+            padding-left: 37%;
+            border-bottom: 1px solid silver;
+            background-color: rgb(11, 52, 80);
+            font-weight: 502;
+            letter-spacing: 1px;
+            text-decoration: underline;
+           }
+
+    #formbody{
+          background-color: rgb(11, 52, 80);
+           }
+    #header{
+        width: 100%;
+        overflow: none;
+        background-color: rgb(6, 65, 92);
+        color: gainsboro;
+        height: 40px;
+        font-weight: 700;
+        padding-left: 30px;
+        font-size: 20px;
+        padding-top: 5px;
+        display: inline-flex;
+        flex-wrap: nowrap;
+
+             }
+
+    #admin{
+          margin-left: 50%;
+          } 
+          
+          
+    #adm{
+         font-weight: 100;
+         color: goldenrod;
+         font-style: oblique;
+
+           }
+
+    #menu{
+       margin-left: 10%;
+       font-size: 25px;
+       font-weight: bold;
+       position: relative;
+       top: -5px;
+       display: none;
+          }
+
+
+
+    #menu2{
+       margin-left: 10%;
+       font-size: 25px;
+       font-weight: bold;
+       position: relative;
+       top: -5px;
+       
+         }  
+
+    #bigger{
+            margin-top: 20px;
+            position: fixed;
+         }
+    
+    #bigmenu{
+          width: 15%;
+          padding-left: 10px;
+          padding-top: 1px;
+          padding-bottom: 30px;
+          margin-left: 10px;
+          border-radius: 10px;
+          background-image: url('/imgs/off.jpeg');
+         }
+
+    #bigcontent{
+            width: 82%;
+            padding-left: 10px;
+            padding-top: 1px;
+            margin-left: 20px;
+            background-color: rgb(6, 65, 92);
+            border-radius: 10px;
+            overflow: hidden;
+            padding-right: 10px;
+            padding-bottom: 10px;
+
+         }
+
+    #pillz{
+             display: flex;
+             flex-direction: column;
+             overflow-y: auto;
+             width: 100%;
+         }
+
+    #navlink2{
+            display: flex;
+            flex-grow: 1;
+            padding-left:20%;
+            border: 1px solid cadetblue;
+            margin-top: 40px;
+            color: gainsboro;
+          }
+       
+
+    #icon{
+        margin-right: 10px;
+    }
+      
+    #dash{
+        color: gainsboro;
+        font-family: cursive;
+        margin-top: 10px;
+        font-weight: 500;
+        border-bottom: 1px solid silver;
+        width: 98%;
+        padding-left: 42%;
+    }
+
+    #card{
+       height: 110px;
+       overflow: none;
+       background-color: dodgerblue;
+        }
+    #card2{
+       height: 110px; 
+       overflow: none;
+       background-color: rgb(46, 214, 206);
+        }
+
+    #card3{
+       height: 110px;
+       overflow: none;
+       background-color:rgb(255, 132, 138) ;
+        } 
+    
+    #card4{
+       height: 110px;
+       overflow: none;
+       margin-top: 60px;
+       background-color: rgb(177, 96, 231);
+        }    
+
+    #card5{
+       height: 110px;
+       overflow: none;
+       background-color: rgb(247, 180, 94);
+       margin-top: 60px;
+        } 
+
+    #card6{
+       height: 110px;
+       overflow: none;
+       background-color: #43f862;
+       margin-top: 60px;
+        }      
+        
+    #card7{
+       height: 110px;
+       overflow: hidden;
+       margin-top: 60px;
+        }  
+
+    .col-4{
+       padding: 10px;
+        }    
+
+    #cardHeader{
+       padding-left: 23%;
+       font-weight: bolder;
+       letter-spacing: 1px;
+       word-spacing: 10px;
+      }
+
+    #patientsNumber{
+         padding-left: 45%;
+         font-size: 23px;
+         font-weight: bold;
+         padding-top: 20px;
+        }
+
+    #cont{
+        margin-top: 30px;
+        }
+
+    #gif{
+         height: 110px;
+         width: 100%;
+         border-radius: 10px;
+         margin-top: 50px;
+        }
+
+    #cunt{
+       height: 600px;
+       overflow: hidden;
+       padding-bottom: 30px;
+       scrollbar-width: none;  
+       z-index: 9900;
+       transition: filter 2s ease;
+        }
+    #searchcolumn{
+            padding-left: 12%;
+            padding-top: 10px;
+            padding-bottom: 8px;
+        }
+
+    #search{
+          width: 80%;
+          height: 40px;
+          background-color: rgb(14, 45, 66);
+          border: 1px solid rgb(172, 171, 170);
+          border-radius: 7px;
+          outline: none;
+          color: gainsboro;
+          padding-left: 10px;
+        }
+
+    #search::placeholder{
+            position: relative;
+            left: 30%;
+            color: rgb(165, 162, 162);
+        }
+
+    #searchicon{
+          color: gainsboro;
+          margin-right: 20px;
+          font-weight: bold;
+        }
+
+    #label{
+            color: gainsboro;
+            font-family: sans-serif;
+            font-weight: 600;
+            padding-left: 10px;
+            border-bottom: 1px solid cadetblue;
+            text-align: center;
+            border-top: 1px solid cadetblue;
+            border-radius: 8px;
+            background-image: url("/imgs/off.jpeg");
+            background-size: cover;
+        }
+
+    #data{
+         text-align: center;
+         color: gainsboro;
+         font-family: sans-serif;
+         border: 1px solid cadetblue;
+        }
+
+    #border{
+            position: sticky;
+            overflow-x: hidden;
+            overflow-y: auto;
+            height: 90px;
+            border: 1px solid cadetblue;
+            max-height: 450px;
+            z-index: 100;
+            scrollbar-width: none;
+            height: auto;
+            padding-bottom: 20px;
+            border-radius: 5px;
+            padding: 20px 8px;
+        }
+
+    #rill{
+      margin-left: 5px;
+      padding-bottom: 10px;
+        }
+
+    .tab-pane{
+        transition: all 5s ease;
+      }
+
+    #popover{
+        z-index: 9999999999;
+        position: fixed;
+        width: 50%;
+        top: 12%;
+        left: 25%;
+        height: 500px;
+        overflow: auto;
+        scrollbar-width: none;
+        transform: scale(0);
+        background-color: rgb(9, 53, 73);
+        transition: transform 2s ease;
+     }
+
+    #close-pop{
+      color: rgb(247, 93, 75);
+      margin-left: 70%;
+      font-size: 20px;
+     }
+
+    #h3ad{
+        font-weight: bold;
+        padding-left: 10%;
+        color: gainsboro;
+     }
+
+    .kill{
+        color: silver;
+     }
+
+    .new-p{
+        color: limegreen;
+        font-weight: 501;
+      }
+
+    #pane3{
+        overflow: auto;
+        background-color: rgb(6, 65, 92);
+      }
+
+    #master{
+        background-color: rgb(6, 65, 92);
+        overflow: auto;
+        height: 600px;
+      }
+
+    .patient-reg{
+            position: sticky;
+            overflow-x: hidden;
+            overflow-y: auto;
+            border: 1px solid cadetblue;
+            z-index: 100;
+            scrollbar-width: none;
+            height: 500px;
+            padding-bottom: 20px;
+            border-radius: 5px;
+            padding: 10px 8px;
+      }
+
+      .app-head{
+        color: silver;
+        border-bottom: 1px solid silver;
+        padding-left: 40%;
+        font-weight: 501;
+        position: relative;
+        top: -23px;
+        text-decoration: underline;
+      }
+
+    
+}
+
+ 

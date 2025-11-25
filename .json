@@ -1,0 +1,58 @@
+[
+  {
+    "id": "1764070332176",
+    "firstname": "Joy",
+    "surname": "Wangari",
+    "dob": "2004-12-10",
+    "phone": "0734251634",
+    "gender": "female",
+    "city": "mlolongo",
+    "town": "Roysambu",
+    "emname": "wanjiku",
+    "emphone": "0713235363",
+    "date": "11/25/2025",
+    "time": "2:32:12 PM"
+  },
+  {
+    "id": "1764091126554",
+    "firstname": "Elvis",
+    "surname": "Wahome",
+    "dob": "2004-02-02",
+    "phone": "0712345727",
+    "gender": "male",
+    "city": "kirinyaga",
+    "town": "majuu",
+    "emname": "none",
+    "emphone": "0722647252",
+    "date": "11/25/2025",
+    "time": "8:18:46 PM"
+  },
+  {
+    "id": "1764092474750",
+    "firstname": "Morraa",
+    "surname": "Brenda",
+    "dob": "2004-12-10",
+    "phone": "0724253624",
+    "gender": "male",
+    "city": "kirinyaga",
+    "town": "majuu",
+    "emname": "musa",
+    "emphone": "0725245727",
+    "date": "11/25/2025",
+    "time": "8:41:14 PM"
+  },
+  {
+    "id": "1764093644553",
+    "firstname": "Julian",
+    "surname": "Tracy",
+    "dob": "2004-12-10",
+    "phone": "0735473748",
+    "gender": "female",
+    "city": "Nairobi",
+    "town": "Allsops",
+    "emname": "Elvo",
+    "emphone": "0780285943",
+    "date": "11/25/2025",
+    "time": "9:00:44 PM"
+  }
+]
